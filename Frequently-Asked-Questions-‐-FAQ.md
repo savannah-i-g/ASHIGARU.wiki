@@ -43,7 +43,7 @@ At one point, in a similar but older project, I had conceived the idea of using 
 ## Performance
 
 ### Q:
-"[X] about [Y] dependency being slow"
+_**"[X] about [Y] dependency being slow"**_
 
 ### A:
 I honestly wasn't sure on how to word this one, but after submitting this to others I had got feedback prior to testing - this mostly revolves around performance or some other kind of issue relating to memory/CPU usage. Whether this is Node, js, React, Ink, or just using the CLI in general like this - I can assure you I know this works on hardware that most people should far surpass.
